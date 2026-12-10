@@ -1,0 +1,7 @@
+# Versions used for the reported experiments (Python 3.10.20, NVIDIA RTX A6000).
+# The evaluation utilities in this repository need only numpy and scipy; torch
+# and scikit-learn are listed because the full release uses them.
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+torch==2.1.2
