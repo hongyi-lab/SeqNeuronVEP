@@ -1,0 +1,61 @@
+{
+  "title": "SeqNeuronVEP: Recovering assay-relevant variant-effect signals beyond protein language model likelihood",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "description": "Analysis code, panel manifests, frozen-representation extraction scripts and derived per-variant predictions for SeqNeuronVEP, a readout that selects and orients native hidden coordinates of a frozen protein language model using assay labels, and averages their standardized responses with equal weights to score unseen variants. All measurements come from the public ProteinGym, TAPE, FLIP/GB1 and FLIP2 benchmarks; no new experimental data were generated.",
+  "keywords": [
+    "protein language models",
+    "variant-effect prediction",
+    "frozen representations",
+    "assay-conditioned readouts",
+    "deep mutational scanning"
+  ],
+  "creators": [
+    {
+      "name": "Gao, Hongyi",
+      "orcid": "0009-0007-4722-1192",
+      "affiliation": "School of Aerospace, Mechanical and Mechatronic Engineering, The University of Sydney"
+    },
+    {
+      "name": "Shi, Chuancheng",
+      "orcid": "0009-0002-2278-2341",
+      "affiliation": "School of Computer Science, The University of Sydney"
+    },
+    {
+      "name": "Li, Yanli",
+      "orcid": "0000-0001-9842-2209",
+      "affiliation": "School of Computer Science, The University of Sydney"
+    },
+    {
+      "name": "Ding, Wenze",
+      "orcid": "0000-0003-0940-2885",
+      "affiliation": "School of Computer Science, The University of Sydney"
+    },
+    {
+      "name": "Liu, Xiaochen",
+      "orcid": "0000-0002-3516-9426",
+      "affiliation": "School of Biomedical Engineering, Faculty of Engineering, The University of Sydney"
+    },
+    {
+      "name": "You, Jingjing",
+      "orcid": "0000-0002-2461-0140",
+      "affiliation": "School of Medical Sciences, The University of Sydney"
+    },
+    {
+      "name": "Yong, Ken-Tye",
+      "orcid": "0000-0001-7936-2941",
+      "affiliation": "School of Biomedical Engineering, Faculty of Engineering, The University of Sydney"
+    },
+    {
+      "name": "Hu, Kun",
+      "orcid": "0000-0002-6891-8059",
+      "affiliation": "School of Science, Edith Cowan University"
+    },
+    {
+      "name": "Wang, Zhiyong",
+      "orcid": "0000-0002-8043-0312",
+      "affiliation": "School of Computer Science, The University of Sydney"
+    }
+  ]
+}
