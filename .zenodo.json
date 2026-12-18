@@ -3,7 +3,7 @@
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
-  "description": "Analysis code, panel manifests, frozen-representation extraction scripts and derived per-variant predictions for SeqNeuronVEP, a readout that selects and orients native hidden coordinates of a frozen protein language model using assay labels, and averages their standardized responses with equal weights to score unseen variants. All measurements come from the public ProteinGym, TAPE, FLIP/GB1 and FLIP2 benchmarks; no new experimental data were generated.",
+  "description": "This release contains the evaluation and statistical routines for SeqNeuronVEP. Given predictions and measurements, the software computes signed Spearman correlations, averages across settings, residue-level summaries, bootstrap confidence intervals and statistical tests with multiple-testing correction. The archive includes tests, installation instructions and dependency versions. The study uses measurements from ProteinGym, TAPE, FLIP and FLIP2. Version 0.1.0 covers the analysis of existing predictions only.",
   "keywords": [
     "protein language models",
     "variant-effect prediction",
